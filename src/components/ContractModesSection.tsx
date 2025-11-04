@@ -1,5 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle2, Clock } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { CheckCircle2, Clock, ArrowRight } from "lucide-react";
 
 const modes = [
   {
@@ -29,6 +30,10 @@ const modes = [
 ];
 
 const ContractModesSection = () => {
+  const scrollToContact = () => {
+    document.getElementById("contato")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <section className="py-20 bg-gradient-to-b from-background to-muted">
       <div className="container mx-auto px-4">
@@ -74,6 +79,18 @@ const ContractModesSection = () => {
               </CardContent>
             </Card>
           ))}
+        </div>
+
+        <div className="text-center mt-12">
+          <Button 
+            variant="default" 
+            size="lg" 
+            onClick={scrollToContact}
+            className="text-lg px-8 py-6 h-auto"
+          >
+            Solicitar Cotação
+            <ArrowRight className="w-5 h-5 ml-2" />
+          </Button>
         </div>
       </div>
     </section>

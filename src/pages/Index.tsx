@@ -18,7 +18,7 @@ const Index = () => {
       <footer className="bg-secondary text-secondary-foreground py-6">
         <div className="container mx-auto px-4 text-center">
           <p className="text-sm">
-            © 2024 TerraMax - Terraplanagem & Locação. Todos os direitos reservados.
+            © 2024 São Vitor Locações (SVL) - Terraplanagem & Locação. Todos os direitos reservados.
           </p>
         </div>
       </footer>

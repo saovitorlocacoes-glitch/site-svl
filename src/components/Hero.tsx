@@ -21,7 +21,7 @@ const Hero = () => {
 
       {/* Content */}
       <div className="container mx-auto px-4 py-32 relative z-10">
-        <div className="max-w-3xl">
+        <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 leading-tight">
             Terraplanagem e Locação: Do Aluguel à Empreita
           </h1>

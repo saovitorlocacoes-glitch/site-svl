@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Phone, Mail, MapPin } from "lucide-react";
 
+const whatsappLink = "https://wa.me/5511996809510?text=Ol%C3%A1!%20Quero%20fazer%20um%20or%C3%A7amento%20de%20terraplanagem.";
+
 const FinalCTA = () => {
   return (
     <section id="contato" className="py-20 bg-secondary">
@@ -23,8 +25,8 @@ const FinalCTA = () => {
                     <Phone className="w-6 h-6 text-primary" />
                   </div>
                   <span className="font-semibold text-foreground">Telefone</span>
-                  <a href="tel:+5511999999999" className="text-muted-foreground hover:text-primary transition-colors">
-                    (11) 99999-9999
+                  <a href="tel:+5511996809510" className="text-muted-foreground hover:text-primary transition-colors">
+                    (11) 9 9680-9510
                   </a>
                 </div>
 
@@ -33,8 +35,8 @@ const FinalCTA = () => {
                     <Mail className="w-6 h-6 text-primary" />
                   </div>
                   <span className="font-semibold text-foreground">E-mail</span>
-                  <a href="mailto:contato@terramax.com.br" className="text-muted-foreground hover:text-primary transition-colors">
-                    contato@terramax.com.br
+                  <a href="mailto:saovitorlocacoes@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                    saovitorlocacoes@gmail.com
                   </a>
                 </div>
 
@@ -51,9 +53,11 @@ const FinalCTA = () => {
             </CardContent>
           </Card>
 
-          <Button size="lg" className="text-lg px-8 py-6 h-auto shadow-xl">
-            <Phone className="w-5 h-5 mr-2" />
-            Falar com um Especialista
+          <Button asChild size="lg" className="text-lg px-8 py-6 h-auto shadow-xl">
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              <Phone className="w-5 h-5 mr-2" />
+              Falar com um Especialista
+            </a>
           </Button>
         </div>
       </div>

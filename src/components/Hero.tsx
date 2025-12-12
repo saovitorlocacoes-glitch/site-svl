@@ -2,11 +2,9 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import heroImage from "@/assets/hero-construction.jpg";
 
-const Hero = () => {
-  const scrollToContact = () => {
-    document.getElementById("contato")?.scrollIntoView({ behavior: "smooth" });
-  };
+const whatsappLink = "https://wa.me/5511996809510?text=Ol%C3%A1!%20Quero%20fazer%20um%20or%C3%A7amento%20de%20terraplanagem.";
 
+const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
@@ -30,13 +28,15 @@ const Hero = () => {
             <span className="block mt-2 text-accent font-semibold">Equipamentos revisados, prontos para o trabalho.</span>
           </p>
           <Button 
+            asChild
             variant="hero" 
             size="lg" 
-            onClick={scrollToContact}
             className="text-lg px-8 py-6 h-auto"
           >
-            Orçamento Rápido
-            <ArrowRight className="w-5 h-5 ml-2" />
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              Orçamento Rápido
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </a>
           </Button>
         </div>
       </div>

@@ -29,11 +29,9 @@ const modes = [
   }
 ];
 
-const ContractModesSection = () => {
-  const scrollToContact = () => {
-    document.getElementById("contato")?.scrollIntoView({ behavior: "smooth" });
-  };
+const whatsappLink = "https://wa.me/5511996809510?text=Ol%C3%A1!%20Quero%20fazer%20um%20or%C3%A7amento%20de%20terraplanagem.";
 
+const ContractModesSection = () => {
   return (
     <section className="py-20 bg-gradient-to-b from-background to-muted">
       <div className="container mx-auto px-4">
@@ -83,13 +81,15 @@ const ContractModesSection = () => {
 
         <div className="text-center mt-12">
           <Button 
+            asChild
             variant="default" 
             size="lg" 
-            onClick={scrollToContact}
             className="text-lg px-8 py-6 h-auto"
           >
-            Solicitar Cotação
-            <ArrowRight className="w-5 h-5 ml-2" />
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              Solicitar Cotação
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </a>
           </Button>
         </div>
       </div>
